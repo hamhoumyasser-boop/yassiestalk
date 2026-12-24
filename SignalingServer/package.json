@@ -1,0 +1,15 @@
+{
+  "name": "yassiestalk-signaling",
+  "version": "1.0.0",
+  "description": "Lightweight WebSocket P2P signaling server for room-code pairing (zero media relay)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
